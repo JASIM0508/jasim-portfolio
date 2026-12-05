@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="26" x2="1118" y2="645" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#152D3A"/>
+      <stop offset=".52" stop-color="#183A45"/>
+      <stop offset="1" stop-color="#252847"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0" cy="0" r="1" gradientTransform="matrix(0 255 -255 0 782 313)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD8AB"/>
+      <stop offset="1" stop-color="#F08F9E" stop-opacity=".08"/>
+    </radialGradient>
+    <linearGradient id="person" x1="645" y1="213" x2="892" y2="499" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE4C8"/>
+      <stop offset="1" stop-color="#F5A9B2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="65" y1="247" x2="462" y2="504" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9EEE2" stop-opacity=".97"/>
+      <stop offset="1" stop-color="#E5F4EB" stop-opacity=".94"/>
+    </linearGradient>
+    <pattern id="stars" width="92" height="92" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="21" r="1.5" fill="#FFF" fill-opacity=".34"/>
+      <circle cx="73" cy="64" r="1" fill="#FFF" fill-opacity=".24"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <path fill="url(#stars)" d="M0 0h1200v675H0z"/>
+  <circle cx="792" cy="317" r="221" fill="url(#sun)"/>
+  <path d="M0 521c163-78 269-79 405-37 150 46 243 41 376-13 137-56 264-48 419 7v197H0V521Z" fill="#162D3A"/>
+  <path d="M0 568c147-47 254-47 384-13 136 36 253 38 395-11 149-51 273-38 421 9v122H0V568Z" fill="#122633"/>
+  <text x="67" y="119" fill="#F9F3E9" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="800" letter-spacing="-1">Happy Helper</text>
+  <text x="70" y="158" fill="#A7E4D0" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">A GENTLER SPACE TO RESET</text>
+  <rect x="67" y="213" width="362" height="248" rx="28" fill="url(#card)"/>
+  <circle cx="111" cy="260" r="20" fill="#C9E6D8"/>
+  <path d="M104 261c0-7 14-7 14 0 0 8-7 12-7 12s-7-4-7-12Z" fill="#468C78"/>
+  <text x="146" y="257" fill="#385C58" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">YOUR DAILY CHECK-IN</text>
+  <text x="98" y="318" fill="#1C3839" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700">How are you feeling?</text>
+  <text x="99" y="346" fill="#64817A" font-family="Inter,Arial,sans-serif" font-size="15">Take a moment just for you.</text>
+  <g>
+    <rect x="98" y="377" width="72" height="48" rx="15" fill="#FFF" fill-opacity=".78"/>
+    <rect x="181" y="377" width="72" height="48" rx="15" fill="#DDF1E8"/>
+    <rect x="264" y="377" width="72" height="48" rx="15" fill="#FFF" fill-opacity=".78"/>
+    <text x="119" y="408" fill="#52766B" font-family="Arial,sans-serif" font-size="23">☁</text>
+    <text x="204" y="408" fill="#4D9C81" font-family="Arial,sans-serif" font-size="23">♡</text>
+    <text x="287" y="408" fill="#A57B79" font-family="Arial,sans-serif" font-size="23">☼</text>
+  </g>
+  <circle cx="790" cy="261" r="34" fill="#F4C4A8"/>
+  <path d="M756 258c-2-42 23-68 62-59 24 5 37 26 30 55-13-13-25-24-47-24-13 14-26 22-45 28Z" fill="#263544"/>
+  <path d="M743 307c14-25 34-36 59-36 27 0 50 12 65 36l59 126-75 41-48-82-47 82-75-41 62-126Z" fill="url(#person)"/>
+  <path d="M735 420c39 31 97 36 151 0l38 55c-30 38-79 58-128 55-47-2-88-19-117-55l56-55Z" fill="#C6E5D3"/>
+  <path d="M695 539c24-33 59-49 99-49 45 0 79 16 103 49m-259 24h417" stroke="#D8F4E6" stroke-opacity=".55" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1001 179c-29-28-74-7-60 28 8 20 41 43 60 54 19-11 52-34 60-54 14-35-31-56-60-28Z" fill="#EFA3AE" fill-opacity=".88"/>
+  <path d="M1028 315h105m-105 27h73" stroke="#B9DCCF" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#9ED7BD" stroke-width="4" stroke-linecap="round">
+    <path d="M1056 486v72m0-45c-18-24-35-28-50-26 6 22 22 35 50 37m0-18c13-23 27-32 45-33-2 22-17 36-45 41"/>
+    <path d="M1103 518v41m0-27c-12-15-22-18-33-17 4 15 15 23 33 25m0-13c9-16 19-22 31-23-1 15-12 25-31 28"/>
+  </g>
+</svg>

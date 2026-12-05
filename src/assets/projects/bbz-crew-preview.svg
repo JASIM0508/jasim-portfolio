@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="4" x2="1096" y2="676" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171719"/>
+      <stop offset=".56" stop-color="#28241F"/>
+      <stop offset="1" stop-color="#111820"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="137" y1="127" x2="900" y2="551" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1C7"/>
+      <stop offset=".5" stop-color="#E4B75D"/>
+      <stop offset="1" stop-color="#A46B30"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientTransform="matrix(0 337 -337 0 848 339)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0A64E" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#E0A64E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="lines" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 42 42 0" stroke="#FFF" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <path fill="url(#lines)" d="M0 0h1200v675H0z"/>
+  <circle cx="848" cy="339" r="290" fill="url(#halo)"/>
+  <circle cx="863" cy="342" r="201" stroke="#E8C278" stroke-opacity=".17"/>
+  <circle cx="863" cy="342" r="165" stroke="#E8C278" stroke-opacity=".13" stroke-dasharray="2 10"/>
+  <path d="M72 91h1056" stroke="#E3C47C" stroke-opacity=".35"/>
+  <text x="72" y="130" fill="#C7B48D" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="650" letter-spacing="5">INDEPENDENT STARTUP  /  BUILT TO STAND OUT</text>
+  <text x="73" y="330" fill="#FFF9EB" font-family="Inter,Arial,sans-serif" font-size="104" font-weight="850" letter-spacing="-7">BB'Z</text>
+  <text x="80" y="389" fill="url(#gold)" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="750" letter-spacing="12">CREW</text>
+  <path d="M80 417h290" stroke="url(#gold)" stroke-width="2"/>
+  <text x="80" y="459" fill="#BEB6A6" font-family="Inter,Arial,sans-serif" font-size="17">A fresh voice for a new generation.</text>
+  <rect x="80" y="491" width="156" height="48" rx="24" fill="#E5BD6E"/>
+  <text x="107" y="522" fill="#1C1A16" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="750" letter-spacing="1">MEET THE CREW</text>
+  <path d="M795 202c43-65 146-102 235-52 90 51 115 148 74 226-38 72-127 113-207 94-101-25-164-150-102-268Z" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M823 234c34-51 113-78 181-39 69 39 89 114 57 173-29 55-97 87-158 72-77-19-125-114-80-206Z" fill="#D2A85C" fill-opacity=".08" stroke="#EBCB82" stroke-opacity=".4"/>
+  <path d="M922 191c-47 46-69 99-66 161 2 50 24 93 66 128m0-289c47 46 69 99 66 161-2 50-24 93-66 128" stroke="#E8C278" stroke-opacity=".55" stroke-width="2"/>
+  <path d="M817 351h211M838 289h166m-166 124h166" stroke="#E8C278" stroke-opacity=".32" stroke-width="2"/>
+  <circle cx="922" cy="352" r="19" fill="#F0CF85"/>
+  <circle cx="922" cy="352" r="6" fill="#322718"/>
+  <g fill="#E8C278">
+    <circle cx="1111" cy="183" r="4"/><circle cx="1096" cy="475" r="3"/><circle cx="758" cy="490" r="3"/>
+    <circle cx="725" cy="236" r="2"/><circle cx="1044" cy="128" r="2"/>
+  </g>
+  <text x="853" y="577" fill="#D6C59F" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="4">IDENTITY  ·  PURPOSE  ·  COMMUNITY</text>
+</svg>

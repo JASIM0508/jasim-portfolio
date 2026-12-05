@@ -1,0 +1,315 @@
+{
+  "navbar": {
+    "about": "About",
+    "projects": "Projects", 
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Jasim Ahamed 👋",
+    "title": "Computer Science Student | Aspiring Developer",
+    "description_1": "I'm a Computer Science and Engineering student passionate about technology and software development.",
+    "description_2": "I'm currently exploring programming, learning new technologies, and building my technical skills.",
+    "scroll_indicator": "Scroll Down",
+    "social_links": {
+      "email_label": "Email",
+      "github_label": "GitHub", 
+      "linkedin_label": "LinkedIn",
+      "resume_label": "Resume"
+    },
+    "scroll_aria_label": "Scroll to next section"
+  },
+  "aboutMe": {
+    "sectionLabel": "About Me",
+    "title": "A little about me",
+    "description": "I'm Jasim Ahamed, a Computer Science and Engineering student. I'm passionate about programming, software development, and exploring new technologies. I enjoy learning new concepts, improving my problem-solving skills, and building creative projects. My goal is to grow as a software developer and create technology that makes a meaningful impact.",
+    "learningLabel": "Currently learning",
+    "learning": {
+      "python": "Python",
+      "c": "C"
+    },
+    "details": {
+      "degree": {
+        "label": "Degree",
+        "value": "B.E. Computer Science and Engineering"
+      }
+    }
+  },
+  "whatIUse": {
+    "sectionLabel": "Skills",
+    "title": "Technical Skills",
+    "description": "Programming languages I’m learning and areas I’m currently exploring.",
+    "programmingLanguages": {
+      "title": "Programming Languages",
+      "python": "Python",
+      "c": "C",
+      "html": "HTML",
+      "java": "Java"
+    },
+    "currentlyExploring": {
+      "title": "Currently Exploring",
+      "machineLearning": "Machine Learning",
+      "webDevelopment": "Web Development",
+      "softwareDevelopment": "Software Development",
+      "computerNetworks": "Computer Networks"
+    },
+    "categories": {
+      "frontend": {
+        "title": "Frontend",
+        "technologies": {
+          "react": {
+            "title": "React",
+            "description": "Modern UI library for building interactive interfaces"
+          },
+          "nextjs": {
+            "title": "Next.js",
+            "description": "Full-stack React framework for production"
+          },
+          "typescript": {
+            "title": "TypeScript",
+            "description": "Type-safe JavaScript for better development"
+          },
+          "tailwind": {
+            "title": "Tailwind CSS",
+            "description": "Utility-first CSS framework for rapid styling"
+          },
+          "shadcn": {
+            "title": "shadcn/ui",
+            "description": "Beautifully designed components built with Radix UI and Tailwind CSS"
+          },
+          "jest": {
+            "title": "Jest",
+            "description": "JavaScript testing framework for quality assurance"
+          },
+          "graphql": {
+            "title": "GraphQL",
+            "description": "Query language for APIs and data fetching"
+          },
+          "zustand": {
+            "title": "Zustand",
+            "description": "Small, fast and scalable state management for React"
+          },
+          "framermotion": {
+            "title": "Framer Motion",
+            "description": "Production-ready motion library for React animations"
+          }
+        }
+      },
+      "backend": {
+        "title": "Backend",
+        "technologies": {
+          "nodejs": {
+            "title": "Node.js",
+            "description": "JavaScript runtime for server-side development"
+          },
+          "nestjs": {
+            "title": "NestJS",
+            "description": "Progressive Node.js framework for scalable applications"
+          },
+          "prisma": {
+            "title": "Prisma",
+            "description": "Modern database toolkit and ORM"
+          },
+          "postgresql": {
+            "title": "PostgreSQL",
+            "description": "Powerful relational database system"
+          },
+          "mongodb": {
+            "title": "MongoDB",
+            "description": "NoSQL database for flexible data storage"
+          },
+          "firebase": {
+            "title": "Firebase",
+            "description": "Backend-as-a-Service platform by Google"
+          },
+          "supabase": {
+            "title": "Supabase",
+            "description": "Open source Firebase alternative"
+          },
+          "django": {
+            "title": "Django",
+            "description": "High-level Python web framework"
+          },
+          "drizzle": {
+            "title": "Drizzle ORM",
+            "description": "Type-safe SQL-like ORM for TypeScript"
+          },
+          "sqlite": {
+            "title": "SQLite",
+            "description": "Lightweight embedded database for local storage"
+          },
+          "redis": {
+            "title": "Redis",
+            "description": "In-memory data store for caching and real-time features"
+          },
+          "fastapi": {
+            "title": "FastAPI",
+            "description": "Modern, fast web framework for building APIs with Python"
+          },
+          "pytorch": {
+            "title": "PyTorch",
+            "description": "Open source machine learning framework for deep learning"
+          },
+          "bullmq": {
+            "title": "BullMQ",
+            "description": "Redis-based queue system for handling distributed jobs and messages"
+          }
+        }
+      },
+      "mobile": {
+        "title": "Mobile",
+        "technologies": {
+          "reactnative": {
+            "title": "React Native",
+            "description": "Cross-platform mobile app development"
+          },
+          "expo": {
+            "title": "Expo",
+            "description": "Platform for universal React Native applications"
+          },
+          "flutter": {
+            "title": "Flutter",
+            "description": "Google's UI toolkit for mobile apps"
+          }
+        }
+      },
+      "tools": {
+        "title": "Tools",
+        "technologies": {
+          "git": {
+            "title": "Git",
+            "description": "Version control for tracking code changes"
+          },
+          "github": {
+            "title": "GitHub",
+            "description": "Code hosting platform for version control"
+          },
+          "docker": {
+            "title": "Docker",
+            "description": "Containerization for consistent deployment"
+          },
+          "vscode": {
+            "title": "VS Code",
+            "description": "Powerful code editor with rich extensions"
+          },
+          "postman": {
+            "title": "Postman",
+            "description": "API development and testing platform"
+          },
+          "swagger": {
+            "title": "Swagger",
+            "description": "API documentation and design tools"
+          }
+        }
+      }
+    }
+  },
+  "project": {
+    "title": "Projects",
+    "sectionLabel": "My work",
+    "description": "Here's a curated collection of projects I've worked on, showcasing my experience with modern web and mobile technologies.",
+    "cta": "More projects on",
+    "projects": {
+      "thanos": {
+        "title": "THANOS – AI Physical Well-Being",
+        "description": "An AI-focused physical well-being concept centered on helping people build healthier daily routines through clear, approachable guidance."
+      },
+      "gta6": {
+        "title": "GTA 6",
+        "description": "A cinematic, interactive experience that brings the energy of the GTA 6 setting to the web."
+      },
+      "happyHelper": {
+        "title": "Happy Helper – Mental Wellness Hub",
+        "description": "A calm, supportive mental wellness hub designed to make self-care and emotional well-being resources easy to explore."
+      },
+      "bbzCrew": {
+        "title": "BB'Z CREW – Startup Brand Website",
+        "description": "A bold, responsive brand website introducing the BB'Z CREW startup, its identity, and its offering."
+      },
+      "fitBot": {
+        "title": "Fit-Bot – AGI Fitness Assistant",
+        "description": "An AGI fitness assistant concept that brings workout and well-being support together in one approachable experience."
+      }
+    },
+    "ariaLabels": {
+      "viewGithub": "View on GitHub",
+      "viewLive": "Live Demo"
+    }
+  },
+  "contact": {
+    "sectionLabel": "Get in Touch",
+    "title": "Contact",
+    "description1": "I'm open to new opportunities, collaborations and exciting projects.",
+    "description2": "If you have a project in mind or would like to discuss potential solutions, please do not hesitate to contact me.",
+    "description3": "I welcome conversations with fellow developers and potential partners. You can reach me via the form below or through my social media channels.",
+    "socialHeading": "Let's Work Together",
+    "links": {
+      "email": "Email",
+      "github": "GitHub",
+      "linkedin": "LinkedIn"
+    },
+    "form": {
+      "heading": "Send a Message",
+      "emailNote": "This form opens your email app with the message filled in; it does not send automatically.",
+      "emailName": "Full Name",
+      "emailAddress": "Email Address",
+      "labels": {
+        "name": "Full Name",
+        "email": "Email Address",
+        "subject": "Subject",
+        "message": "Message"
+      },
+      "placeholders": {
+        "name": "Your full name",
+        "email": "your.email@example.com",
+        "subject": "What would you like to discuss?",
+        "message": "Please describe your project or inquiry..."
+      },
+      "validation": {
+        "nameRequired": "Name is required",
+        "nameMinLength": "Name must be at least 2 characters",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "messageRequired": "Message is required",
+        "messageMinLength": "Message must be at least 10 characters"
+      },
+      "buttons": {
+        "send": "Send Message",
+        "sending": "Sending..."
+      }
+    },
+    "success": {
+      "title": "Message Sent!",
+      "description": "Thank you for reaching out. I will respond to your inquiry shortly."
+    },
+    "submissions": {
+      "received": "message received",
+      "receivedPlural": "messages received"
+    },
+    "socialLinks": {
+      "github": {
+        "name": "GitHub",
+        "username": "",
+        "description": "View projects and code"
+      },
+      "linkedin": {
+        "name": "LinkedIn",
+        "username": "",
+        "description": "Connect professionally"
+      },
+      "email": {
+        "name": "Email",
+        "username": "",
+        "description": "Send a direct message"
+      },
+      "instagram": {
+        "name": "Instagram",
+        "username": "",
+        "description": "Follow the visual journey"
+      }
+    }
+  },
+  "footer": {
+    "text": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}

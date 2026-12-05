@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="27" x2="1097" y2="654" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#061826"/>
+      <stop offset=".58" stop-color="#0B2B3A"/>
+      <stop offset="1" stop-color="#101A32"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(320 250 -250 320 858 321)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1ED6C4" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#1ED6C4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="62" y1="0" x2="1084" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4EE6D0"/>
+      <stop offset="1" stop-color="#64B6FF"/>
+    </linearGradient>
+    <linearGradient id="person" x1="754" y1="219" x2="944" y2="504" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B0FFF0"/>
+      <stop offset="1" stop-color="#43BBD5"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#C1F5FF" stroke-opacity=".06"/>
+    </pattern>
+    <filter id="blur" x="604" y="58" width="600" height="600" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="44"/>
+    </filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1200v675H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v675H0z"/>
+  <circle cx="868" cy="321" r="239" fill="url(#glow)" filter="url(#blur)"/>
+  <circle cx="862" cy="325" r="185" stroke="#5DE6D3" stroke-opacity=".2"/>
+  <circle cx="862" cy="325" r="143" stroke="#5DE6D3" stroke-opacity=".15" stroke-dasharray="4 12"/>
+  <path d="M65 573h1069" stroke="#A8F5F1" stroke-opacity=".16"/>
+  <text x="66" y="128" fill="#F4FFFF" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="2">THANOS</text>
+  <text x="69" y="171" fill="#69E5D2" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">AI PHYSICAL WELL-BEING</text>
+  <text x="69" y="216" fill="#C5D8E5" font-family="Inter,Arial,sans-serif" font-size="20">Build healthier habits, one day at a time.</text>
+  <rect x="67" y="265" width="259" height="212" rx="22" fill="#102F40" fill-opacity=".92" stroke="#C1F5FF" stroke-opacity=".16"/>
+  <text x="92" y="306" fill="#A8C6D3" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">TODAY'S MOVEMENT</text>
+  <text x="92" y="360" fill="#F4FFFF" font-family="Inter,Arial,sans-serif" font-size="43" font-weight="750">7,842</text>
+  <text x="92" y="386" fill="#68DECD" font-family="Inter,Arial,sans-serif" font-size="15">steps  ·  +18% this week</text>
+  <path d="M91 440c21-3 24-19 42-19s20 13 38 13 24-29 44-29 24 20 40 20 18-12 44-18" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="904" cy="226" r="34" fill="#C9FFF4"/>
+  <path d="M872 279c-41 22-56 58-62 104l-11 60 41 10 32-76 21 45 68 14 9-35-56-26-12-71c-3-18-14-29-30-25Z" fill="url(#person)"/>
+  <path d="m872 293-65 32-42-34m115 12 55 27 46-19m-141 93-57 67-47 8m107-77 57 57 75 4" stroke="#B8FFF2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M740 481h238" stroke="#5DE6D3" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="862" cy="325" r="202" stroke="#5DE6D3" stroke-opacity=".38" stroke-width="2" stroke-dasharray="2 13"/>
+  <rect x="875" y="475" width="213" height="59" rx="16" fill="#0C2636" stroke="#A8F5F1" stroke-opacity=".2"/>
+  <circle cx="905" cy="504" r="9" fill="#59E2CE"/>
+  <text x="928" y="510" fill="#E6FBFA" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="650">WELLNESS IN MOTION</text>
+</svg>

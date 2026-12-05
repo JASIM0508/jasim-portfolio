@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="592" y1="0" x2="598" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17152F"/>
+      <stop offset=".48" stop-color="#632D70"/>
+      <stop offset=".76" stop-color="#E65B87"/>
+      <stop offset="1" stop-color="#F5A66D"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="772" y1="189" x2="772" y2="441" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE7A0"/>
+      <stop offset="1" stop-color="#FF6FAE"/>
+    </linearGradient>
+    <linearGradient id="car" x1="423" y1="444" x2="882" y2="557" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21D9D0"/>
+      <stop offset=".5" stop-color="#67A6FF"/>
+      <stop offset="1" stop-color="#F05CA8"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="498" x2="0" y2="675" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#231D35"/>
+      <stop offset="1" stop-color="#090E1B"/>
+    </linearGradient>
+    <pattern id="grain" width="38" height="38" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r="1" fill="#FFF" fill-opacity=".1"/>
+      <circle cx="27" cy="26" r="1" fill="#FFF" fill-opacity=".08"/>
+    </pattern>
+    <filter id="sunGlow" x="560" y="54" width="430" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1200v675H0z"/>
+  <circle cx="773" cy="326" r="166" fill="#FF79B4" fill-opacity=".42" filter="url(#sunGlow)"/>
+  <circle cx="773" cy="326" r="127" fill="url(#sun)"/>
+  <path d="M647 329h252M660 351h226M680 374h186M706 398h136" stroke="#A44376" stroke-opacity=".54" stroke-width="7"/>
+  <text x="64" y="108" fill="#FFF4E8" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="6">NEON COAST  /  NIGHT DRIVE</text>
+  <text x="61" y="190" fill="#FFF9F5" font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-2">GTA 6</text>
+  <text x="67" y="226" fill="#F7B9D2" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="4">AN ORIGINAL CITY-NIGHT CONCEPT</text>
+  <path d="M0 422h1200v253H0z" fill="url(#road)"/>
+  <path d="m0 421 1200-2" stroke="#FF7AB5" stroke-opacity=".8" stroke-width="3"/>
+  <path d="m0 448 1200-1" stroke="#56E2E4" stroke-opacity=".38" stroke-width="2"/>
+  <g fill="#18152B">
+    <path d="M0 313h77v109H0zm89-65h66v174H89zm78 34h94v130h-94zm112-97h82v227h-82zm98 76h72v151h-72zm194 14h88v137h-88zm100-78h82v215h-82zm102 54h98v161h-98zm117-97h69v258h-69zm87 81h91v177h-91zm108-44h74v221h-74z"/>
+  </g>
+  <g stroke="#54E6E2" stroke-width="3" stroke-linecap="round">
+    <path d="M116 278v14m32-14v14m175-70v17m33-17v17m297 68v16m142-86v15m185-13v16m34-16v16m124 3v15"/>
+  </g>
+  <g stroke="#FA77B1" stroke-width="3" stroke-linecap="round">
+    <path d="M30 343v13m70-78v13m198-47v13m408 59v13m220-114v14m152 98v13"/>
+  </g>
+  <g fill="#101321">
+    <path d="M54 422c-4-103 10-174 35-214-3 68 8 134 28 214h-20c-18-60-29-112-32-157-8 43-9 96-3 157H54Z"/>
+    <path d="M1111 422c-1-90 12-155 37-195-2 64 7 125 23 195h-18c-15-54-24-101-27-142-7 39-8 88-3 142h-12Z"/>
+  </g>
+  <g stroke="#101321" stroke-width="7" stroke-linecap="round">
+    <path d="M91 213c-16-29-40-45-71-49m74 40c7-37 25-63 56-79m-55 94c-28-13-57-14-88-3m103-18c27-22 55-32 84-30"/>
+    <path d="M1148 221c-13-31-34-51-65-62m69 54c11-38 32-62 65-74m-66 89c-29-15-58-19-89-11m103-12c28-19 57-26 86-21"/>
+  </g>
+  <path d="M0 581h1200" stroke="#52617F" stroke-opacity=".38" stroke-width="2"/>
+  <path d="m160 675 144-94m690 94-144-94" stroke="#48516D" stroke-opacity=".3" stroke-width="2"/>
+  <g transform="translate(356 433)">
+    <path d="m54 86 41-69c11-18 25-27 49-31l148-16c23-2 44 5 61 24l72 81c23 7 37 21 39 44l-5 35H29l-5-27c-4-20 8-35 30-41Z" fill="#10182A" stroke="url(#car)" stroke-width="4"/>
+    <path d="m118 19 29-34c8-9 17-13 30-14l115-13c15-2 26 3 37 16l43 49-254-4Z" fill="#28324A" stroke="#72E3E9" stroke-opacity=".78" stroke-width="3"/>
+    <path d="m235-26 4 47 128 3-37-42c-7-8-15-11-27-10L235-26Z" fill="#4B3158" stroke="#FF7EB8" stroke-opacity=".82" stroke-width="2"/>
+    <path d="m48 85 364 4" stroke="#FF78B6" stroke-width="5"/>
+    <path d="m36 120 33 1m338 1 36 2" stroke="#FFE5B5" stroke-width="9" stroke-linecap="round"/>
+    <path d="M112 173a34 34 0 1 0 0-68 34 34 0 0 0 0 68Zm282 0a34 34 0 1 0 0-68 34 34 0 0 0 0 68Z" fill="#0A0E1A" stroke="#5CCFD8" stroke-width="5"/>
+    <circle cx="112" cy="139" r="12" fill="#8797B2"/>
+    <circle cx="394" cy="139" r="12" fill="#8797B2"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h1200v675H0z"/>
+</svg>

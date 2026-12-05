@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+@keyframes marquee-vertical {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-100%); }
+}
+.animate-marquee {
+  animation: marquee var(--duration, 15s) linear infinite;
+}
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration, 15s) linear infinite;
+}
+
+@keyframes hero-avatar-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+
+.hero-avatar-float {
+  animation: hero-avatar-float 5.5s ease-in-out infinite;
+}
+
+@keyframes jasim-os-float {
+  0%, 100% { transform: translateY(0) rotateX(0deg) rotateY(-7deg); }
+  50% { transform: translateY(-7px) rotateX(4deg) rotateY(7deg); }
+}
+
+@keyframes jasim-os-orbit {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes jasim-os-particle {
+  0%, 100% { opacity: 0.3; transform: translate3d(0, 0, 0); }
+  50% { opacity: 0.85; transform: translate3d(0, -12px, 0); }
+}
+
+@keyframes jasim-os-star {
+  0%, 100% { opacity: 0.15; transform: scale(0.7); }
+  50% { opacity: 0.8; transform: scale(1.35); }
+}
+
+@keyframes jasim-os-cinematic-exit {
+  0% { opacity: 1; transform: translateX(0) skewX(0); clip-path: inset(0); }
+  18% { opacity: 1; transform: translateX(-8px) skewX(-1deg); clip-path: inset(8% 0 68%); }
+  34% { opacity: 1; transform: translateX(10px) skewX(1deg); clip-path: inset(35% 0 38%); }
+  52% { opacity: 1; transform: translateX(-5px); clip-path: inset(68% 0 8%); }
+  72% { opacity: 0.9; transform: translateX(4px) scale(1.02); clip-path: inset(48% 0 48%); }
+  100% { opacity: 0; transform: scale(1.08); clip-path: inset(50% 0 50%); }
+}
+
+.jasim-os-logo {
+  animation: jasim-os-float 4.2s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+.jasim-os-orbit {
+  animation: jasim-os-orbit 36s linear infinite;
+}
+
+.jasim-os-particle {
+  animation: jasim-os-particle 5s ease-in-out infinite;
+}
+
+.jasim-os-star {
+  animation: jasim-os-star 3.2s ease-in-out infinite;
+}
+
+.jasim-os-progress-ring {
+  transition: stroke-dashoffset 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.jasim-os-loader--glitch {
+  animation: jasim-os-cinematic-exit 520ms steps(1, end) both;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .project-card-artwork {
+    transition: transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .group:hover .project-card-artwork {
+    transform: scale(1.05);
+  }
+}
+
+.neon-button-hover {
+  transition: box-shadow 250ms ease, filter 250ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .neon-button-hover:hover {
+    filter: brightness(1.08);
+    box-shadow: 0 0 22px rgba(59, 130, 246, 0.32), 0 0 38px rgba(139, 92, 246, 0.24);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-avatar-float,
+  .jasim-os-logo,
+  .jasim-os-orbit,
+  .jasim-os-particle,
+  .jasim-os-star {
+    animation: none;
+  }
+
+  .jasim-os-progress-ring {
+    transition: none;
+  }
+
+  .jasim-os-loader--glitch {
+    animation-duration: 180ms;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0e0e0e;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+::-webkit-scrollbar-corner {
+  background: #f1f1f1;
+}
+
+.thin-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+
+@layer base {
+  body {
+    font-family: 'Poppins', 'Roboto', sans-serif;
+  }
+  html {
+  scroll-behavior: smooth;
+}
+}
